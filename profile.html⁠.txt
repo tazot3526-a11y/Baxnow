@@ -1,0 +1,11 @@
+<!DOCTYPE html>
+<html>
+<head><link rel="stylesheet" href="style.css"></head>
+<body>
+    <div class="container">
+        <h2>შენი პროფილი</h2>
+        <a href="deposit.html"><button>დეპოზიტი</button></a>
+        <a href="withdraw.html"><button>გატანა</button></a>
+    </div>
+</body>
+</html>

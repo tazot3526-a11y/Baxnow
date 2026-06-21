@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <link rel="stylesheet" href="style.css">
+    <title>Baxnow</title>
+</head>
+<body>
+
+    <div class="container">
+        <h1>Baxnow</h1>
+        <p>შენი ბალანსი: 0 ₼</p>
+        
+        <button onclick="buyProduct()">პროდუქტის ყიდვა</button>
+        
+        <br><br>
+        <a href="register.html">რეგისტრაცია</a>
+    </div>
+
+    <script>
+        // აქ არის ლოგიკა: ბალანსი არის 0, პროდუქტის ფასი - 50
+        let userBalance = 0; 
+        let productPrice = 50;
+
+        function buyProduct() {
+            if (userBalance >= productPrice) {
+                alert("გილოცავთ! თქვენ წარმატებით შეიძინეთ პროდუქტი.");
+            } else {
+                alert("შეცდომა: ბალანსზე არ გაქვთ საკმარისი თანხა! გთხოვთ, შეავსოთ დეპოზიტი.");
+            }
+        }
+    </script>
+
+</body>
+</html>

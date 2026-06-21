@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html>
+<head><link rel="stylesheet" href="style.css"></head>
+<body>
+    <div class="container">
+        <h2>თანხის გატანა</h2>
+        <input type="number" placeholder="თანხა">
+        <button>გატანა</button>
+        <br><br><a href="profile.html">უკან</a>
+    </div>
+</body>
+</html>

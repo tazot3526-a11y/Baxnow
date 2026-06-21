@@ -1,0 +1,11 @@
+<!DOCTYPE html>
+<html>
+<head><link rel="stylesheet" href="style.css"></head>
+<body>
+    <div class="container">
+        <h2>დეპოზიტი</h2>
+        <p>ჩარიცხეთ თანხა ამ მისამართზე: 0x123...abc</p>
+        <a href="profile.html"><button>უკან</button></a>
+    </div>
+</body>
+</html>

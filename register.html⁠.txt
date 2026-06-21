@@ -1,0 +1,11 @@
+<!DOCTYPE html>
+<html>
+<head><link rel="stylesheet" href="style.css"></head>
+<body>
+    <div class="container">
+        <h2>რეგისტრაცია</h2>
+        <input type="text" placeholder="სახელი"><br><br>
+        <a href="profile.html"><button>რეგისტრაცია</button></a>
+    </div>
+</body>
+</html>

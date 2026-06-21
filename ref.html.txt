@@ -1,0 +1,11 @@
+<!DOCTYPE html>
+<html>
+<head><link rel="stylesheet" href="style.css"></head>
+<body>
+    <div class="container">
+        <h2>რეფერალები</h2>
+        <p>მოიწვიე მეგობრები!</p>
+        <a href="profile.html"><button>პროფილი</button></a>
+    </div>
+</body>
+</html>
